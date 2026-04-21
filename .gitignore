@@ -1,0 +1,25 @@
+# ESP-IDF and CMake generated output
+build/
+**/CMakeFiles/
+**/cmake_install.cmake
+**/CMakeCache.txt
+**/compile_commands.json
+**/build.ninja
+**/rules.ninja
+**/config.env
+**/project_description.json
+**/flasher_args.json
+
+# Flash argument artifacts
+**/*-flash_args
+**/flash_*args
+
+# Temporary and backup files
+*.tmp
+*.bak
+.tmp_ei_new_model/
+
+# Editor and OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
